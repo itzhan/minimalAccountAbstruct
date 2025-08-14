@@ -1,0 +1,160 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="53e7d836-d176-44b4-b2f7-4fa80c91eebf" name="更改" comment="">
+      <change afterPath="$PROJECT_DIR$/../../.gitmodules" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Foundry/lib/forge-std" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../foundry-ERC20/lib/forge-std" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../foundry-ERC20/lib/openzeppelin-contracts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../foundry-defi-stablecoin/lib/chainlink-brownie-contracts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../foundry-defi-stablecoin/lib/forge-std" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../foundry-defi-stablecoin/lib/openzeppelin-contracts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../foundry-defi-stablecoin/src/libraries/OracleLib.sol" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../foundry-merkle-airdrop/.idea/foundry-merkle-airdrop.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../foundry-merkle-airdrop/Makefile" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../foundry-merkle-airdrop/interactZk.sh" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../foundry-merkle-airdrop/lib/forge-std" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../foundry-merkle-airdrop/lib/foundry-devops" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../foundry-merkle-airdrop/lib/murky" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../foundry-merkle-airdrop/lib/openzeppelin-contracts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../foundry-merkle-airdrop/script/DeployMerkleAirdrop.s.sol" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../foundry-merkle-airdrop/script/GenerateInput.s.sol" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../foundry-merkle-airdrop/script/Interact.s.sol" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../foundry-merkle-airdrop/script/MakeMerkle.s.sol" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../foundry-merkle-airdrop/src/BagelToken.sol" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../foundry-merkle-airdrop/src/MerkleAirdrop.sol" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../foundry-merkle-airdrop/test/MerkleAirdrop.t.sol" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Makefile" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/account-abstraction" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/forge-std" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/foundry-era-contracts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/openzeppelin-contracts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/script/DeployMinimal.s.sol" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/script/HelpConfig.s.sol" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/script/SendPackedUserOp.s.sol" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/ethereum/MinimalAccount.sol" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/zkSync/ZkMinimalAccount.sol" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/test/MinimalAccountTest.t.sol" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../foundry-nft/lib/forge-std" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../foundry-nft/lib/foundry-devops" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../foundry-rebase-token/.idea/foundry-rebase-token.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../foundry-rebase-token/bridgeToZksync.sh" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../foundry-rebase-token/lib/ccip" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../foundry-rebase-token/lib/chainlink-local" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../foundry-rebase-token/lib/forge-std" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../foundry-rebase-token/lib/openzeppelin-contracts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../foundry-rebase-token/script/BridgeToken.s.sol" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../foundry-rebase-token/script/ConfigurePool.s.sol" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../foundry-rebase-token/script/Deployer.s.sol" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../foundry-rebase-token/src/RebaseToken.sol" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../foundry-rebase-token/src/RebaseTokenPool.sol" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../foundry-rebase-token/src/Vault.sol" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../foundry-rebase-token/src/interface/IRebaseToken.sol" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../foundry-rebase-token/test/CrossChainTest.t.sol" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../foundry-rebase-token/test/RebaseTokenTest.t.sol" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../foundry-upgrades/.idea/foundry-upgrades.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../foundry-upgrades/lib/forge-std" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../foundry-upgrades/lib/foundry-devops" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../foundry-upgrades/lib/openzeppelin-contracts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../foundry-upgrades/lib/openzeppelin-contracts-upgradeable" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../foundry-upgrades/script/DeployBox.s.sol" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../foundry-upgrades/script/UpgradeBox.s.sol" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../foundry-upgrades/src/BoxV1.sol" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../foundry-upgrades/src/BoxV2.sol" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../foundry-upgrades/src/EIP-1967-SmallProxy.sol" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../foundry-upgrades/test/DeployAndUpgradeTest.t.sol" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../SimpleStorage.sol" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../foundry-rebase-token/lib/forge-std/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/../foundry-rebase-token/lib/forge-std/README.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../foundry-rebase-token/lib/forge-std/test/StdCheats.t.sol" beforeDir="false" afterPath="$PROJECT_DIR$/../foundry-rebase-token/lib/forge-std/test/StdCheats.t.sol" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../foundry-rebase-token/lib/forge-std/test/StdConstants.t.sol" beforeDir="false" afterPath="$PROJECT_DIR$/../foundry-rebase-token/lib/forge-std/test/StdConstants.t.sol" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../foundry-rebase-token/lib/forge-std/test/StdStorage.t.sol" beforeDir="false" afterPath="$PROJECT_DIR$/../foundry-rebase-token/lib/forge-std/test/StdStorage.t.sol" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/../.." />
+    <option name="ROOT_SYNC" value="DONT_SYNC" />
+  </component>
+  <component name="KubernetesApiPersistence">{}</component>
+  <component name="KubernetesApiProvider">{
+  &quot;isMigrated&quot;: true
+}</component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 8
+}</component>
+  <component name="ProjectId" id="312eLpKV5QPVM4VvvUGJIS09LJg" />
+  <component name="ProjectLevelVcsManager">
+    <ConfirmationsSetting value="2" id="Add" />
+  </component>
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ASKED_SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager&quot;: &quot;true&quot;,
+    &quot;SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
+    &quot;junie.onboarding.icon.badge.shown&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;/Users/itzhan/Desktop/web3学习/高级阶段学习/foundry-minimal-account-abstraction&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;preferences.pluginManager&quot;,
+    &quot;ts.external.directory.path&quot;: &quot;/Applications/IntelliJ IDEA.app/Contents/plugins/javascript-plugin/jsLanguageServicesImpl/external&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  }
+}</component>
+  <component name="RunManager">
+    <configuration default="true" type="JetRunConfigurationType">
+      <module name="foundry-minimal-account-abstraction" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration default="true" type="KotlinStandaloneScriptRunConfigurationType">
+      <module name="foundry-minimal-account-abstraction" />
+      <option name="filePath" />
+      <method v="2" />
+    </configuration>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-9823dce3aa75-fbdcb00ec9e3-intellij.indexing.shared.core-IU-251.25410.129" />
+        <option value="bundled-js-predefined-d6986cc7102b-6a121458b545-JavaScript-IU-251.25410.129" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="默认任务">
+      <changelist id="53e7d836-d176-44b4-b2f7-4fa80c91eebf" name="更改" comment="" />
+      <created>1754726541952</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1754726541952</updated>
+      <workItem from="1754726543098" duration="36094000" />
+      <workItem from="1754889425613" duration="38814000" />
+      <workItem from="1755066871542" duration="391000" />
+      <workItem from="1755067496281" duration="7000" />
+      <workItem from="1755067510432" duration="31000" />
+      <workItem from="1755067554052" duration="13000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>
